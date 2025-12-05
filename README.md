@@ -1,24 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Starter with Bun Runtime
+
+A modern Next.js starter template optimized for the [Bun](https://bun.sh) runtime. This project includes the latest Next.js features, React 19, Tailwind CSS v4, TypeScript, and is configured for optimal performance with Bun's fast JavaScript runtime.
+
+## Tech Stack
+
+- **Framework**: [Next.js 15.2.4](https://nextjs.org) with App Router
+- **Runtime**: [Bun](https://bun.sh) - Fast all-in-one JavaScript runtime
+- **UI Library**: React 19
+- **Styling**: Tailwind CSS v4 with PostCSS
+- **Language**: TypeScript 5
+- **Code Quality**: ESLint 9 + Prettier with auto-formatting
+- **Build Tool**: Turbopack (enabled in dev mode)
+
+## Features
+
+- ⚡ **Bun Runtime** - Optimized for Bun's fast JavaScript runtime
+- 🚀 **Turbopack** - Next-generation bundler for faster development
+- 🎨 **Tailwind CSS v4** - Latest version with modern CSS features
+- 📝 **TypeScript** - Full type safety out of the box
+- ✨ **Code Formatting** - Prettier configured with ESLint integration
+- 🔤 **Geist Font** - Optimized font loading with `next/font`
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+Make sure you have [Bun](https://bun.sh) installed:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
+curl -fsSL https://bun.sh/install | bash
+```
+
+### Installation
+
+Install dependencies:
+
+```bash
+bun install
+```
+
+### Development
+
+Start the development server:
+
+```bash
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The app will be available at [http://localhost:3000](http://localhost:3000). The page auto-updates as you edit files.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `bun dev` - Start development server with Turbopack
+- `bun build` - Build for production
+- `bun start` - Start production server
+- `bun lint` - Run ESLint
+- `bun format` - Format code with Prettier
+- `bun type-check` - Run TypeScript type checking
+
+### Project Structure
+
+```
+├── src/
+│   └── app/          # Next.js App Router pages
+├── public/           # Static assets
+├── next.config.ts    # Next.js configuration
+├── tsconfig.json     # TypeScript configuration
+├── tailwind.config   # Tailwind CSS configuration (v4)
+└── package.json      # Dependencies and scripts
+```
 
 ## Learn More
 
